@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="AppleCocoa" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="ShowMyLocation" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <!-- Title Label: Show My Location -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Show My Location" textAlignment="center" lineBreakMode="middleTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="label-title">
+                                <rect key="frame" x="57.5" y="65" width="260" height="40"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                <color key="textColor" red="1" green="0" blue="0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+
+                            <!-- Map Kit View -->
+                            <mapView showsUserLocation="NO" translatesAutoresizingMaskIntoConstraints="NO" id="map-view-id" userInteractionEnabled="YES" contentMode="scaleToFill">
+                                <rect key="frame" x="37.5" y="115" width="300" height="300"/>
+                            </mapView>
+
+                            <!-- Your Coordinates Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your coordinates" textAlignment="center" lineBreakMode="middleTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="label-coords">
+                                <rect key="frame" x="57.5" y="440" width="260" height="40"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+
+                            <!-- Latitude Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Latitude:" lineBreakMode="middleTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="label-lat">
+                                <rect key="frame" x="20" y="495" width="90" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+
+                            <!-- Latitude Text Field -->
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" translatesAutoresizingMaskIntoConstraints="NO" id="tf-lat">
+                                <rect key="frame" x="118" y="490" width="190" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            </textField>
+
+                            <!-- Longitude Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Longitude:" lineBreakMode="middleTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="label-lng">
+                                <rect key="frame" x="20" y="538" width="90" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+
+                            <!-- Longitude Text Field -->
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" translatesAutoresizingMaskIntoConstraints="NO" id="tf-lng">
+                                <rect key="frame" x="118" y="533" width="190" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            </textField>
+
+                            <!-- Altitude Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Altitude:" lineBreakMode="middleTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="label-alt">
+                                <rect key="frame" x="20" y="581" width="90" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+
+                            <!-- Altitude Text Field -->
+                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" translatesAutoresizingMaskIntoConstraints="NO" id="tf-alt">
+                                <rect key="frame" x="118" y="576" width="190" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            </textField>
+                        </subviews>
+
+                        <viewLayoutGuide key="safeAreaLayoutGuide" id="Bcu-3y-fUS"/>
+
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+
+                        <constraints>
+                            <!-- Title Label constraints -->
+                            <constraint firstItem="label-title" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="c1"/>
+                            <constraint firstItem="label-title" firstAttribute="top" secondItem="Bcu-3y-fUS" secondAttribute="top" constant="55" id="c2"/>
+                            <constraint firstItem="label-title" firstAttribute="width" secondItem="8bC-Xf-vdC" secondAttribute="width" multiplier="0.693" id="c3"/>
+                            <constraint firstItem="label-title" firstAttribute="height" constant="40" id="c4"/>
+
+                            <!-- Map constraints -->
+                            <constraint firstItem="map-view-id" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="c5"/>
+                            <constraint firstItem="map-view-id" firstAttribute="top" secondItem="label-title" secondAttribute="bottom" constant="10" id="c6"/>
+                            <constraint firstItem="map-view-id" firstAttribute="width" constant="300" id="c7"/>
+                            <constraint firstItem="map-view-id" firstAttribute="height" constant="300" id="c8"/>
+
+                            <!-- Your Coordinates label constraints -->
+                            <constraint firstItem="label-coords" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="c9"/>
+                            <constraint firstItem="label-coords" firstAttribute="top" secondItem="map-view-id" secondAttribute="bottom" constant="25" id="c10"/>
+                            <constraint firstItem="label-coords" firstAttribute="width" constant="260" id="c11"/>
+                            <constraint firstItem="label-coords" firstAttribute="height" constant="40" id="c12"/>
+
+                            <!-- Latitude label constraints -->
+                            <constraint firstItem="label-lat" firstAttribute="top" secondItem="label-coords" secondAttribute="bottom" constant="15" id="c13"/>
+                            <constraint firstItem="label-lat" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="c14"/>
+                            <constraint firstItem="label-lat" firstAttribute="width" constant="90" id="c15"/>
+                            <constraint firstItem="label-lat" firstAttribute="height" constant="25" id="c16"/>
+
+                            <!-- Latitude text field constraints -->
+                            <constraint firstItem="tf-lat" firstAttribute="leading" secondItem="label-lat" secondAttribute="trailing" constant="8" id="c17"/>
+                            <constraint firstItem="tf-lat" firstAttribute="centerY" secondItem="label-lat" secondAttribute="centerY" id="c18"/>
+                            <constraint firstItem="tf-lat" firstAttribute="width" constant="190" id="c19"/>
+                            <constraint firstItem="tf-lat" firstAttribute="height" constant="30" id="c20"/>
+
+                            <!-- Longitude label constraints -->
+                            <constraint firstItem="label-lng" firstAttribute="top" secondItem="label-lat" secondAttribute="bottom" constant="18" id="c21"/>
+                            <constraint firstItem="label-lng" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="c22"/>
+                            <constraint firstItem="label-lng" firstAttribute="width" constant="90" id="c23"/>
+                            <constraint firstItem="label-lng" firstAttribute="height" constant="25" id="c24"/>
+
+                            <!-- Longitude text field constraints -->
+                            <constraint firstItem="tf-lng" firstAttribute="leading" secondItem="label-lng" secondAttribute="trailing" constant="8" id="c25"/>
+                            <constraint firstItem="tf-lng" firstAttribute="centerY" secondItem="label-lng" secondAttribute="centerY" id="c26"/>
+                            <constraint firstItem="tf-lng" firstAttribute="width" constant="190" id="c27"/>
+                            <constraint firstItem="tf-lng" firstAttribute="height" constant="30" id="c28"/>
+
+                            <!-- Altitude label constraints -->
+                            <constraint firstItem="label-alt" firstAttribute="top" secondItem="label-lng" secondAttribute="bottom" constant="18" id="c29"/>
+                            <constraint firstItem="label-alt" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="20" id="c30"/>
+                            <constraint firstItem="label-alt" firstAttribute="width" constant="90" id="c31"/>
+                            <constraint firstItem="label-alt" firstAttribute="height" constant="25" id="c32"/>
+
+                            <!-- Altitude text field constraints -->
+                            <constraint firstItem="tf-alt" firstAttribute="leading" secondItem="label-alt" secondAttribute="trailing" constant="8" id="c33"/>
+                            <constraint firstItem="tf-alt" firstAttribute="centerY" secondItem="label-alt" secondAttribute="centerY" id="c34"/>
+                            <constraint firstItem="tf-alt" firstAttribute="width" constant="190" id="c35"/>
+                            <constraint firstItem="tf-alt" firstAttribute="height" constant="30" id="c36"/>
+                        </constraints>
+                    </view>
+
+                    <!-- Outlet connections -->
+                    <connections>
+                        <outlet property="myMap" destination="map-view-id" id="outlet-map"/>
+                        <outlet property="myLatitude" destination="tf-lat" id="outlet-lat"/>
+                        <outlet property="myLongitude" destination="tf-lng" id="outlet-lng"/>
+                        <outlet property="myAltitude" destination="tf-alt" id="outlet-alt"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+    </scenes>
+</document>
